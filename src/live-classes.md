@@ -1,12 +1,5 @@
 # Live sessions
 
-## Final Project Discussion
-
-For your final project, you will build and demo an automation for your organization. Set up time below to discuss your project plan with Ope.
-
-### <a href="https://app.onecal.io/b/opebukola/schoolrunbook-demo" target="_blank" rel="noopener noreferrer">Book final project discussion</a>
-
-
 ## Office hours
 
 Need help with your projects? Book a time with a coach that works for you.

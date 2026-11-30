@@ -38,11 +38,8 @@ Complete the steps in order:
 1. **Ideate:** think of a few tasks that you or your colleagues do regularly that you could automate. Good candidates are processes that are time-consuming, brittle, or pass data between many tools.
 2. **Map them out:** write a few basic bullet points on how each task works. How long does it take? Where does the data flow? What might happen if the automation goes wrong?
 3. **Pick a workflow:** consider building a small first version, then adding to it later to make it more complex.
-4. **Meet with Ope:** set up time to discuss your project plan. Bring your notes; if you haven't picked one yet, you can decide together.
 
-<p><a href="https://app.onecal.io/b/opebukola/schoolrunbook-demo" target="_blank" rel="noopener noreferrer">Book your final project discussion</a></p>
-
-**Done when:** you've met with Ope and agreed on what you'll build.
+**Done when:** you've picked the workflow you'll build.
 
 ## 2. Write your design doc
 
