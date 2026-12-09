@@ -6,7 +6,7 @@ For the last two weeks of the course, you build an automation for your own schoo
 > **Key dates**
 >
 > - **Tue Dec 8, 3:00 to 4:30pm ET, Demo Day:** everyone demos their automation to the cohort. Show what you have, even if it's not finished.
-> - **Fri Dec 11:** submit your final project.
+> - **Tue Dec 15:** submit your final project.
 
 Complete the steps in order:
 
@@ -94,7 +94,7 @@ Keep your demo to 5 to 10 minutes:
 ## 5. Submit your project
 
 > [!IMPORTANT]
-> **Submit by Friday, December 11.**
+> **Submit by Tuesday, December 15.**
 >
 > Export your workflow as a JSON file, then <a href="https://forms.gle/tPscydtY3Nc3MCSE9" target="_blank" rel="noopener noreferrer">submit it using this form</a> with a link to your design doc. Make sure anyone with the link can view your design doc.
 >
@@ -171,7 +171,7 @@ Yes. Use your "SchoolRunbook projects" Project in Claude to plan and build your 
 <details>
 <summary><strong>How do I submit, and what do I need for the certificate?</strong></summary>
 
-Submit by Friday, Dec 11. Export your workflow as a JSON file and submit it with a link to your design doc (make sure anyone with the link can view it). To earn the badge and certificate, finish and submit all project assignments and your final project.
+Submit by Tuesday, Dec 15. Export your workflow as a JSON file and submit it with a link to your design doc (make sure anyone with the link can view it). Submitting your final project earns you the badge and certificate.
 </details>
 
 <details>

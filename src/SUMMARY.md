@@ -1,5 +1,5 @@
 # Summary
-[Live sessions](live-classes.md)
+[Course wrap-up](live-classes.md)
 
 [Prework](prework.md)
 
