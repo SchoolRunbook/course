@@ -11,6 +11,7 @@ Congratulations on wrapping up SchoolRunbook! Thank you for building with us the
 Need help with any of this? <a href="https://schoolrunbook.fillout.com/schoolrunbook-office-hours" target="_blank" rel="noopener noreferrer">Book office hours</a>.
 
 ## Demo Day projects
+_Note: project videos and all class recordings are unlisted in YouTube so they can't be searched or accessed without direct link. If you want your demo video file, email coaches@schoolrunbook.com and we'll send it over._
 
 - <a href="https://youtu.be/Di2ykOv5Gqg" target="_blank" rel="noopener noreferrer">Briana</a>: tracks monthly reading progress for 8 schools.
 - <a href="https://youtu.be/b-n40KsQD0k" target="_blank" rel="noopener noreferrer">Andrew</a>: helps principals quickly score observations and draft feedback.
